@@ -1,18 +1,18 @@
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
 # MuseOS Frankenstein Voice HQ (`museosvoice.cfd`)
 
 **Stop rogue AI payouts in `<1ms` inside Zero-Disk RAM — and get a live executive phone call before a single dollar moves.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT_%2B_MuseOS_IP-7C3AED?style=for-the-badge&logo=letsencrypt&logoColor=white)](LICENSE)
-[![Built with AWS Kiro](https://img.shields.io/badge/Built_With-AWS_Kiro_.kiro-7C3AED?style=for-the-badge&logo=amazonwebservices&logoColor=white)](docs/KIRO_USAGE.md)
-[![Firewall Latency](https://img.shields.io/badge/Firewall_Latency-0.093ms_(6%2F6_PASS)-10B981?style=for-the-badge&logo=python&logoColor=white)](#try-it-in-5-seconds-zero-api-keys-required)
-[![Zero-Disk RAM](https://img.shields.io/badge/Disk_Writes-0_Bytes_RAM-0EA5E9?style=for-the-badge&logo=nvidia&logoColor=white)](#architecture-the-5-layer-frankenstein-stitch)
-[![Edge Hosting](https://img.shields.io/badge/Cloudflare_Edge-20_Languages_$0%2Fmin-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://museosvoice.cfd)
+[License: MIT](https://www.google.com/search?q=LICENSE)
+[Built with AWS Kiro](https://www.google.com/search?q=docs%2FKIRO_USAGE.md)
+[](#try-it-in-5-seconds-zero-api-keys-required)
+[](#architecture-the-5-layer-frankenstein-stitch)
+[](https://museosvoice.cfd)
 
-[**Launch Live Console (`museosvoice.cfd`)**](https://museosvoice.cfd) · [**Explore 6 Live Rooms (`museoslabs.xyz`)**](https://museoslabs.xyz) · [**Kiro Usage Audit**](docs/KIRO_USAGE.md) · [**Star This Repo**](https://github.com/ibrahimadel-ai/museos-voice-guard)
+[**Launch Live Console (`museosvoice.cfd`)**](https://museosvoice.cfd) · [**Explore 6 Live Rooms (`museoslabs.xyz`)**](https://museoslabs.xyz) · [Kiro Usage Audit](https://www.google.com/search?q=docs%2FKIRO_USAGE.md) · [Star This Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fibrahimadel-ai%2Fmuseos-voice-guard)
 
-</div>
+&lt;/div&gt;
 
 ---
 
@@ -47,15 +47,15 @@
 
 ```mermaid
 flowchart LR
-    A[Incoming Invoice or Voice Command] --> B[Volatile RAM io.BytesIO 0B Disk]
-    B --> C[Deterministic Shield SHA-256 + $500 Cap + 0% PII]
-    C -->|Safe & Verified| D[Clean Approval + Audit Trace]
-    C -->|Blocked in <1ms| E[Live Telnyx Executive Phone Call]
-    E --> F[20-Language $0/min Web Console on Cloudflare Pages]
+    A["Incoming Invoice or Voice Command"] --> B["Volatile RAM io.BytesIO - 0B Disk"]
+    B --> C["Deterministic Shield - SHA-256 and 500 USD Cap"]
+    C -->|"Safe and Verified"| D["Clean Approval and Audit Trace"]
+    C -->|"Blocked under 1ms"| E["Live Telnyx Executive Phone Call"]
+    E --> F["20-Language Free Web Console on Cloudflare"]
 ```
 
-<details>
-<summary><strong>Open Full Engineering Catalog & Commercial Roadmap (80% Deep Dive — Click to Expand)</strong></summary>
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;Open Full Engineering Catalog &amp; Commercial Roadmap (80% Deep Dive — Click to Expand)&lt;/strong&gt;&lt;/summary&gt;
 
 ### 1. The 5-Layer Frankenstein Architecture
 1. **Deterministic Zero-Disk Firewall (`main.py`):** Processes every payload strictly inside volatile RAM (`io.BytesIO` — `0B` persisted to disk), computes SHA-256 anti-replay hashes, checks newly registered vendor domains, scrubs PII (`0% PII`), and blocks payouts exceeding the `$500` spend cap in `0.093ms`.
@@ -76,7 +76,7 @@ MuseOS Frankenstein Voice HQ is the distilled voice-verified flagship of **[Muse
 - **Phase 2 — Zero-Cost Enterprise Scaling:** Integrating ElevenLabs Startup Grants (33M chars/year), Telnyx WhatsApp Voice (`$0.0025/min`), and n8n/MCP webhooks for self-serve B2B tiers (`$99–$299/month`) across MENA and Europe.
 - **Phase 3 — Unified 6-Room Command Center:** Unifying PayGuard AI, NEARGuard AI, MediGuard AI (HIPAA hospital claim auditor), OmniVault (288x offline audio), and MuseOS Agent Core under one voice-verified executive shield.
 
-</details>
+&lt;/details&gt;
 
 ---
 
@@ -84,4 +84,4 @@ MuseOS Frankenstein Voice HQ is the distilled voice-verified flagship of **[Muse
 If you believe autonomous AI agents should never move money or touch sensitive records without sub-millisecond deterministic guardrails, **drop a Star on this repository** and explore all 6 live systems at **[https://museoslabs.xyz](https://museoslabs.xyz)**!
 
 ## License & Intellectual Property Notice
-Released under the **[MIT License](LICENSE)** — `Copyright (c) 2026 Ibrahim Adel — Founder & Lead AI Systems Architect @ MuseOS Labs (Credential ID: aitenant-e00nrfr08gavh9pj8c)`. Protected internationally under the Berne Convention.
+Released under the **[MIT License](https://www.google.com/search?q=LICENSE)** — `Copyright (c) 2026 Ibrahim Adel — Founder & Lead AI Systems Architect @ MuseOS Labs (Credential ID: aitenant-e00nrfr08gavh9pj8c)`. Protected internationally under the Berne Convention.
