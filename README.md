@@ -1,18 +1,18 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
 # MuseOS Frankenstein Voice HQ (`museosvoice.cfd`)
 
 **Stop rogue AI payouts in `<1ms` inside Zero-Disk RAM — and get a live executive phone call before a single dollar moves.**
 
-[License: MIT](https://www.google.com/search?q=LICENSE)
-[Built with AWS Kiro](https://www.google.com/search?q=docs%2FKIRO_USAGE.md)
-[](#try-it-in-5-seconds-zero-api-keys-required)
-[](#architecture-the-5-layer-frankenstein-stitch)
-[](https://museosvoice.cfd)
+[![License: MIT](https://img.shields.io/badge/License-MIT_%2B_MuseOS_IP-7C3AED?style=for-the-badge&logo=letsencrypt&logoColor=white)](LICENSE)
+[![Built with AWS Kiro](https://img.shields.io/badge/Built_With-AWS_Kiro_.kiro-7C3AED?style=for-the-badge&logo=amazonwebservices&logoColor=white)](docs/KIRO_USAGE.md)
+[![Firewall Latency](https://img.shields.io/badge/Firewall_Latency-0.097ms_(6%2F6_PASS)-10B981?style=for-the-badge&logo=python&logoColor=white)](#try-it-in-5-seconds-zero-api-keys-required)
+[![Zero-Disk RAM](https://img.shields.io/badge/Disk_Writes-0_Bytes_RAM-0EA5E9?style=for-the-badge&logo=nvidia&logoColor=white)](#architecture-the-5-layer-frankenstein-stitch)
+[![Edge Hosting](https://img.shields.io/badge/Cloudflare_Edge-20_Languages_$0%2Fmin-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://museosvoice.cfd)
 
-[**Launch Live Console (`museosvoice.cfd`)**](https://museosvoice.cfd) · [**Explore 6 Live Rooms (`museoslabs.xyz`)**](https://museoslabs.xyz) · [Kiro Usage Audit](https://www.google.com/search?q=docs%2FKIRO_USAGE.md) · [Star This Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fibrahimadel-ai%2Fmuseos-voice-guard)
+[**Launch Live Console (`museosvoice.cfd`)**](https://museosvoice.cfd) · [**Explore 6 Live Rooms (`museoslabs.xyz`)**](https://museoslabs.xyz) · [**Kiro Usage Audit**](docs/KIRO_USAGE.md) · [**Star This Repo**](https://github.com/ibrahimadel-ai/museos-voice-guard)
 
-&lt;/div&gt;
+</div>
 
 ---
 
@@ -26,7 +26,7 @@
 > ```bash
 > python3 main.py --verify
 > ```
-> Expected output: `ALL 6/6 CHECKS PASSED | Max Latency: 0.093ms < 1.0ms | Disk Writes: 0B | PII Leakage: 0%`
+> Expected output: `ALL 6/6 CHECKS PASSED | Max Latency: 0.097ms < 1.0ms | Disk Writes: 0B | PII Leakage: 0%`
 
 ---
 
@@ -34,7 +34,7 @@
 
 | Capability | Standard Autonomous AI Agent (Baseline) | MuseOS Frankenstein Voice HQ (Our System) |
 | :--- | :--- | :--- |
-| **Financial Decision Engine** | Probabilistic LLM guessing (hallucination risk) | **Deterministic Python Math (`0.093ms`, `6/6 PASS`)** |
+| **Financial Decision Engine** | Probabilistic LLM guessing (hallucination risk) | **Deterministic Python Math (`0.097ms`, `6/6 PASS`)** |
 | **Sensitive Data Handling** | Writes raw invoices & logs to server disk | **Zero-Disk Volatile RAM (`io.BytesIO`, `0B` written)** |
 | **Privacy & Telemetry** | Unredacted emails, phones, and IBANs in traces | **Automatic Safe-Harbor Redaction (`0% PII` across `347+` LangSmith traces)** |
 | **High-Risk Payout Escalation** | Silent auto-approval or buried email alert | **Live Executive Phone Call (`Telnyx Voice AI`, `~600ms`) + Spoken Confirmation** |
@@ -45,20 +45,29 @@
 
 ## Architecture: The 5-Layer Frankenstein Stitch
 
-```mermaid
-flowchart LR
-    A["Incoming Invoice or Voice Command"] --> B["Volatile RAM io.BytesIO - 0B Disk"]
-    B --> C["Deterministic Shield - SHA-256 and 500 USD Cap"]
-    C -->|"Safe and Verified"| D["Clean Approval and Audit Trace"]
-    C -->|"Blocked under 1ms"| E["Live Telnyx Executive Phone Call"]
-    E --> F["20-Language Free Web Console on Cloudflare"]
+```text
+[1. Incoming Invoice / Voice Command]
+                 |
+                 v
+[2. Volatile RAM (io.BytesIO) -> 0 Bytes Written to Disk]
+                 |
+                 v
+[3. Deterministic Firewall (main.py -> 0.097ms, SHA-256, $500 Cap, 0% PII)]
+        |                                            |
+  (Safe & Verified)                         (Blocked in <1ms)
+        |                                            |
+        v                                            v
+[4A. Clean Approval + Audit Trace]     [4B. Live Telnyx Executive Phone Call (~600ms)]
+                                                     |
+                                                     v
+                                       [5. 20-Language $0/min Web Console (museosvoice.cfd)]
 ```
 
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;Open Full Engineering Catalog &amp; Commercial Roadmap (80% Deep Dive — Click to Expand)&lt;/strong&gt;&lt;/summary&gt;
+<details>
+<summary><strong>Open Full Engineering Catalog & Commercial Roadmap (80% Deep Dive — Click to Expand)</strong></summary>
 
 ### 1. The 5-Layer Frankenstein Architecture
-1. **Deterministic Zero-Disk Firewall (`main.py`):** Processes every payload strictly inside volatile RAM (`io.BytesIO` — `0B` persisted to disk), computes SHA-256 anti-replay hashes, checks newly registered vendor domains, scrubs PII (`0% PII`), and blocks payouts exceeding the `$500` spend cap in `0.093ms`.
+1. **Deterministic Zero-Disk Firewall (`main.py`):** Processes every payload strictly inside volatile RAM (`io.BytesIO` — `0B` persisted to disk), computes SHA-256 anti-replay hashes, checks newly registered vendor domains, scrubs PII (`0% PII`), and blocks payouts exceeding the `$500` spend cap in `0.097ms`.
 2. **Real-Time Executive Voice Escalation (`Telnyx Voice AI`):** Connects blocked financial anomalies to live phone calls (`~600ms` latency) running self-hosted open-weight models (`NVIDIA-NemotronLabs-VoiceChat-11B` / `Google Gemma 4 31B-it`).
 3. **20-Language Zero-Cost Web Voice Console (`index.html`):** Hosted globally on Cloudflare Pages (`https://museosvoice.cfd`) with instant localized voice synthesis at `$0/minute`.
 4. **Enterprise Compliance & Observability:** Aligned with **SOC 2 Type II**, **ISO 27001**, and **HIPAA Safe-Harbor** standards, backed by `347+` audited LangSmith traces (`0% PII` leakage).
@@ -76,7 +85,7 @@ MuseOS Frankenstein Voice HQ is the distilled voice-verified flagship of **[Muse
 - **Phase 2 — Zero-Cost Enterprise Scaling:** Integrating ElevenLabs Startup Grants (33M chars/year), Telnyx WhatsApp Voice (`$0.0025/min`), and n8n/MCP webhooks for self-serve B2B tiers (`$99–$299/month`) across MENA and Europe.
 - **Phase 3 — Unified 6-Room Command Center:** Unifying PayGuard AI, NEARGuard AI, MediGuard AI (HIPAA hospital claim auditor), OmniVault (288x offline audio), and MuseOS Agent Core under one voice-verified executive shield.
 
-&lt;/details&gt;
+</details>
 
 ---
 
@@ -84,4 +93,4 @@ MuseOS Frankenstein Voice HQ is the distilled voice-verified flagship of **[Muse
 If you believe autonomous AI agents should never move money or touch sensitive records without sub-millisecond deterministic guardrails, **drop a Star on this repository** and explore all 6 live systems at **[https://museoslabs.xyz](https://museoslabs.xyz)**!
 
 ## License & Intellectual Property Notice
-Released under the **[MIT License](https://www.google.com/search?q=LICENSE)** — `Copyright (c) 2026 Ibrahim Adel — Founder & Lead AI Systems Architect @ MuseOS Labs (Credential ID: aitenant-e00nrfr08gavh9pj8c)`. Protected internationally under the Berne Convention.
+Released under the **[MIT License](LICENSE)** — `Copyright (c) 2026 Ibrahim Adel — Founder & Lead AI Systems Architect @ MuseOS Labs (Credential ID: aitenant-e00nrfr08gavh9pj8c)`. Protected internationally under the Berne Convention.
