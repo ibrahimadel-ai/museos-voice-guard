@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+.env.local
+.DS_Store
+node_modules/
+# NOTE: .kiro/ is intentionally tracked and NOT ignored so specs, hooks, and steering remain verifiable.
