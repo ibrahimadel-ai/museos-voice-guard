@@ -1,0 +1,24 @@
+{
+  "name": "museos-pre-deploy-security-guard",
+  "version": "1.0.0",
+  "description": "Runs deterministic <1ms Zero-Disk & 0% PII verification before every commit or deployment.",
+  "trigger": {
+    "type": "onFileSave",
+    "patterns": [
+      "main.py",
+      "index.html",
+      ".kiro/**/*.md"
+    ]
+  },
+  "action": {
+    "type": "shellCommand",
+    "command": "python3 main.py --verify",
+    "failOnNonZeroExit": true
+  },
+  "guardrails": {
+    "maxLatencyMs": 1.0,
+    "maxDiskWritesBytes": 0,
+    "allowPiiInLogs": false,
+    "requireExplicitVoiceApprovalAboveUsd": 500
+  }
+}
